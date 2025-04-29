@@ -1,2 +1,3 @@
 Welcome to the Elementary wiki!
-Here you will be able to see all things about the mod.
+
+Here you can learn all about the mod and the credit of the mod

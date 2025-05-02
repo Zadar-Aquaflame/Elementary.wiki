@@ -1,4 +1,3 @@
-# New ores
 This mod add :
 - emberstone
 - hydrostone

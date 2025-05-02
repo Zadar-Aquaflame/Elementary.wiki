@@ -1,4 +1,3 @@
-## What is it ?
 The elements improvement table is a custom table able to improve the power of the elemental ores.
 
 ## How to get it ?

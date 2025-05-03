@@ -8,4 +8,4 @@ You can craft this table like this:
 ## Usage
 You can upgrade emberstone and hydrostone ingots and get items that can be useful for this.
 
-Tell me in comment if you want a recipe book for this table.
+Tell me in comment on Curseforge if you want a recipe book for this table.

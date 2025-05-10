@@ -1,7 +1,7 @@
 [[Home]]
 
-## **Common Features**
+### **Common Features**
 * [[Ores|New-ores]]
 
-## **Special Features**
+### **Special Features**
 * [[Elements Improvement Table|Elements-Improvement]]

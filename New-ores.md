@@ -13,6 +13,19 @@ The aqualite armor give you regeneration 3 and dolphins grace 3.
 
 ## How obtain it ?
 The emberstone ore can be found in overworld between -35 and 30 and in the nether between 30 and 90.
+
+![emberstone1](https://github.com/user-attachments/assets/bc386950-3a63-4c5c-ac73-0b4459df8e76)
+![emberstone2](https://github.com/user-attachments/assets/61ccffa2-3a87-44e0-a07f-af31c7081eea)
+
 The hydrostone ore can be found in ocean biomes between -10 and 20.
+
+![hydrostone2](https://github.com/user-attachments/assets/d6dab894-2a7f-4b66-afcc-34b59a7d2508)
+![hydrostone1](https://github.com/user-attachments/assets/ab36ead7-8cf6-47ae-b7c7-5cefa44aa59d)
+
 The emberite ingot can be obtained by the elements improvement.
+
+![emberite](https://github.com/user-attachments/assets/31dc94ff-3053-49b1-9e9f-0122561d4d10)
+
 The aqualite ingot can be obtained by the elements improvement.
+
+![aqualite](https://github.com/user-attachments/assets/909b8670-da9a-4854-b499-cd0f1e74d944)
